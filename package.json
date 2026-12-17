@@ -1,0 +1,56 @@
+{
+	"name": "n8n-nodes-cevanos",
+	"version": "0.1.0",
+	"description": "n8n nodes for Cevanos: talk to your customer-service AI agents, read their conversations, and start workflows from Cevanos events.",
+	"license": "MIT",
+	"homepage": "https://cevanos.ai",
+	"keywords": [
+		"n8n-community-node-package",
+		"cevanos",
+		"customer service",
+		"ai agent",
+		"support"
+	],
+	"author": {
+		"name": "Cevanos",
+		"email": "integrations@cevanos.ai"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Cevanos-by-Cogninest/n8n-nodes-cevanos.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test test/*.test.mjs",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/CevanosApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Cevanos/Cevanos.node.js",
+			"dist/nodes/CevanosTrigger/CevanosTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
