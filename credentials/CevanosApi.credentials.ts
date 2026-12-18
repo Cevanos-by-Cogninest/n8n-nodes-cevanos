@@ -14,7 +14,7 @@ export class CevanosApi implements ICredentialType {
 	icon: Icon = { light: 'file:../icons/cevanos.svg', dark: 'file:../icons/cevanos.dark.svg' };
 
 	documentationUrl =
-		'https://github.com/Cevanos-by-Cogninest/n8n-nodes-cevanos?tab=readme-ov-file#credentials';
+		'https://github.com/Cevanos/n8n-nodes-cevanos?tab=readme-ov-file#credentials';
 
 	properties: INodeProperties[] = [
 		{

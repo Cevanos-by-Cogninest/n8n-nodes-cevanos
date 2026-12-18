@@ -17,7 +17,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Cevanos-by-Cogninest/n8n-nodes-cevanos.git"
+		"url": "https://github.com/Cevanos/n8n-nodes-cevanos.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
